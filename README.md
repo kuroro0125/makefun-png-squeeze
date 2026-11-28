@@ -1,6 +1,6 @@
-[![make.fun badge](https://make.fun/bounty/png-squeeze-01-run-20261127/badge)](https://make.fun/bounty/png-squeeze-01-run-20261127)
-[![make.fun rank](https://make.fun/bounty/png-squeeze-01-run-20261127/rank)](https://make.fun/bounty/png-squeeze-01-run-20261127)
-[![make.fun reward](https://make.fun/bounty/png-squeeze-01-run-20261127/reward)](https://make.fun/bounty/png-squeeze-01-run-20261127)
+[![make.fun badge](https://make.fun/badge/png-squeeze-01-run-20261127.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127)
+[![make.fun rank](https://make.fun/badge/png-squeeze-01-run-20261127/kuroro0125/makefun-png-squeeze/rank.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127)
+[![make.fun reward](https://make.fun/badge/png-squeeze-01-run-20261127/kuroro0125/makefun-png-squeeze/reward.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127)
 
 # makefun-png-squeeze
 
